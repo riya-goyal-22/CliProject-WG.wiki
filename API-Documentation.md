@@ -26,9 +26,9 @@ http:localhost:8000
       "password": "string",
       "city": "string",
       "livingSince": {
-        "days": int,
-        "months": int,
-        "years": int,
+        "days": 0,
+        "months": 0,
+        "years": 0,
       }
     }
     ```
