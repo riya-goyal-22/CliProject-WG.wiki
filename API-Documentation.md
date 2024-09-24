@@ -21,17 +21,18 @@ http:localhost:8000
   - **Description**: Create a new user account.
   - **Request Body**:
     ```json
-  {
-  "username": "string",
-  "password": "string",
-  "city": "string",
-  "livingSince": {
-    "days": int,
-    "months": int,
-    "years": int
-  }
-}
+    {
+      "username": "string",
+      "password": "string",
+      "city": "string",
+      "livingSince": {
+        "days": int,
+        "months": int,
+        "years": int,
+      }
+    }
     ```
+
   - **Responses**:
     - `201`: User created successfully.
     - `400`: Bad Request.
