@@ -18,8 +18,8 @@
       - **Response body**:
         ```json
         {
-          "code": 200,
           "message": "Success",
+          "code": 200,
           "data": [
             {
               "post_id": "+4qQ",
