@@ -61,12 +61,13 @@ The Local Eyes API is a RESTful API that allows interaction with review posts an
 
  - **Add Question for Post**
    - **POST** `/api/post/{post_id}/question`
+   
  - **Add Answer to Question**
    - **PUT** `/api/post/{post_id}/question/{ques_id}`
- 
+
  - **Delete Question**
    - **DELETE** `/api/post/{post_id}/question/{ques_id}`
- 
+
 ## Admin Endpoints
 
  - **Get All Users**
@@ -86,6 +87,12 @@ The Local Eyes API is a RESTful API that allows interaction with review posts an
 
  - **Reactivate User**
    - **POST** `/admin/reactivate/user/{user_id}`
+
+## Error Codes
+ - **2200**: `Success`
+ - **3300**: `Validation Error`
+ - **4400**: `Invalid Request`
+ - **5500**: `DB Error`
 
 ## Conclusion
 This API allows for efficient management of users, posts, and questions, providing all the necessary endpoints for common operations. Ensure that all requests and responses are formatted correctly as per the specifications outlined above.
