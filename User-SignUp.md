@@ -23,8 +23,8 @@
       - **Response body**:
         ```json
         {
-          "code": 200,
           "message": "User created successfully",
+          "code": 200,
           "data": null
         }
         ```
@@ -34,15 +34,15 @@
       - **Response bodies**:
         ```json
         {
-          "code": 400,
           "message": "Invalid JSON body",
+          "code": 400,
           "data": null
         }
         ```
         ```json
         {
-          "code": 400,
           "message": "Password not strong",
+          "code": 400,
           "data": null   
         }
         ``` 
@@ -51,8 +51,8 @@
       - **Response body**:
         ```json
         {
-          "code": 500,
           "message": "Error signing up",
+          "code": 500,
           "data": null
         }
         ```
