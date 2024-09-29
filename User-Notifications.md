@@ -1,6 +1,6 @@
-# User Profile
+# User Notifications
 
-- **POST** `/api/user/notifications`
+- **GET** `/api/user/notifications`
   - **Description**: Authenticate a user and retrieve their notifications.
 
   - **Request cURL**:
