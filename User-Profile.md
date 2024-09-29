@@ -1,5 +1,5 @@
 # User Profile
-- **POST** `/api/users/profile`
+- **POST** `/api/user/profile`
   - **Description**: Authenticate a user and retrieve their profile.
 
   - **Request cURL**:
