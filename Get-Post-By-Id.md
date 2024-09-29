@@ -17,8 +17,8 @@
       - **Response body**:
         ```json
         {
-          "code": 200,
           "message": "Success",
+          "code": 200,
           "data": {
             "post_id": "+4qQ",
             "uuid": "11e6b4a9-7830-11ef-94b7-9cb6d0badcfa",
