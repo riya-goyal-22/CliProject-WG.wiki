@@ -89,8 +89,7 @@ The Local Eyes API is a RESTful API that allows interaction with review posts an
    - **POST** `/admin/reactivate/user/{user_id}`
 
 ## Error Codes
- - **2200**: `Success`
- - **3300**: `Validation Error`
+ - **3300**: `Authorization Error`
  - **4400**: `Invalid Request`
  - **5500**: `DB Error`
 
