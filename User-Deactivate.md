@@ -29,3 +29,12 @@
           "data": null
         }
         ```
+    - **500**: Internal server.
+      - **Response body**:
+        ```json
+        {
+          "message": "Internal server error",
+          "code": 5500,
+          "data": null
+        }
+        ```
