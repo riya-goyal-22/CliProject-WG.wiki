@@ -35,14 +35,14 @@
         ```json
         {
           "message": "Invalid JSON body",
-          "code": 400,
+          "code": 4400,
           "data": null
         }
         ```
         ```json
         {
           "message": "Password not strong",
-          "code": 400,
+          "code": 4400,
           "data": null   
         }
         ``` 
@@ -52,7 +52,7 @@
         ```json
         {
           "message": "Error signing up",
-          "code": 500,
+          "code": 5500,
           "data": null
         }
         ```
