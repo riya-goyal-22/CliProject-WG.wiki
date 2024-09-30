@@ -25,7 +25,16 @@
         ```json
         {
           "message": "Invalid token",
-          "code": 401,
+          "code": 3300,
+          "data": null
+        }
+        ```
+    - **500**: Internal server error.
+      - **Response body**:
+        ```json
+        {
+          "message": "internal server error",
+          "code": 5500,
           "data": null
         }
         ```
