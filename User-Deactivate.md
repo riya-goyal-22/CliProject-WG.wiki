@@ -25,7 +25,7 @@
         ```json
         {
           "message": "Invalid token",
-          "code": 401,
+          "code": 3300,
           "data": null
         }
         ```
