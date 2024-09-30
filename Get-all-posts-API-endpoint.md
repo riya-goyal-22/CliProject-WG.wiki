@@ -48,7 +48,7 @@
         ```json
         {
           "message": "Invalid token",
-          "code": 401,
+          "code": 3300,
           "data": null
         }
         ```
@@ -58,7 +58,7 @@
         ```json
         {
           "message": "DB Error",
-          "code": 500,
+          "code": 5500,
           "data": null
         }
         ```
